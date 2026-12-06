@@ -1,10 +1,10 @@
 # Technical Submission: Autonomous Portfolio Management System (`apms`)
 
-**Submission Header:** [Problem Number & Title — e.g., Autonomous Portfolio Management System]  
-**Candidate Name:** [Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [URL]  
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Submission Header:**  Autonomous Portfolio Management System 
+**Candidate Name:** Mohammed Adil Raichur  
+**Institution & Roll Identifier:** VIT-AP University 23BCE8452  
+**GitHub Repository Link:** [https://github.com/MohammedAdilRaichur/yubi-challenge-23BCE8452.git]  
+**Target Commit Hash:** [c9d6d504f5dc58a4f8c87ed45e9129395a465c1c]  
 
 ---
 
